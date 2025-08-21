@@ -1,0 +1,250 @@
+# ===================================================================
+# ENVIRONMENT & SECRETS - NEVER COMMIT THESE
+# ===================================================================
+
+# Environment files with actual credentials
+.env
+.env.local
+.env.development
+.env.production
+.env.staging
+.env.test
+
+# Backup environment files
+.env.backup
+.env.bak
+*.env.backup
+*.env.bak
+
+# ===================================================================
+# DATABASE & STORAGE - NEVER COMMIT ACTUAL DATA
+# ===================================================================
+
+# PostgreSQL data directory
+volumes/db/data/
+volumes/db/data/*
+
+# Database dumps and backups
+*.sql.gz
+*.dump
+*.backup
+volumes/db/*.dump
+volumes/db/*.backup
+volumes/db/backups/
+
+# Storage uploads and user content
+volumes/storage/*
+!volumes/storage/stub/
+!volumes/storage/.gitkeep
+
+# Logs from running services
+volumes/logs/*.log
+volumes/logs/data/
+
+# ===================================================================
+# DOCKER & CONTAINER DATA
+# ===================================================================
+
+# Docker volumes (if using named volumes)
+docker-volumes/
+.docker/
+
+# Docker build cache
+.dockerignore.local
+
+# Container logs
+*.log
+
+# ===================================================================
+# DEVELOPMENT & IDE FILES
+# ===================================================================
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+.temp/
+
+# ===================================================================
+# NODE.JS & JAVASCRIPT (for any local development)
+# ===================================================================
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+build/
+.next/
+
+# Package manager files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ===================================================================
+# PYTHON (for any local development)
+# ===================================================================
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Python build
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+
+# ===================================================================
+# SUPABASE SPECIFIC
+# ===================================================================
+
+# Supabase generated files (if any)
+.supabase/
+supabase/.branches/
+supabase/.temp/
+
+# Migration states (if using Supabase CLI)
+supabase/migrations/.snapshot.json
+
+# ===================================================================
+# SECURITY & CREDENTIALS
+# ===================================================================
+
+# SSH keys
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# API keys and tokens
+.api-keys
+.tokens
+credentials.json
+service-account.json
+
+# GPG keys
+*.gpg
+*.asc
+
+# ===================================================================
+# BACKUP & TEMPORARY FILES
+# ===================================================================
+
+# System backups
+*.bak
+*.backup
+*.old
+*.orig
+
+# Archive files (unless specifically needed)
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Temporary directories
+tmp/
+temp/
+.tmp/
+.temp/
+
+# ===================================================================
+# MONITORING & LOGS
+# ===================================================================
+
+# Application logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Performance monitoring
+.nyc_output/
+coverage/
+
+# ===================================================================
+# OPERATING SYSTEM
+# ===================================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.nfs*
+
+# ===================================================================
+# ARCHON SPECIFIC (if needed)
+# ===================================================================
+
+# Archon repository (users clone this separately)
+archon/
+
+# Archon user data and uploads
+user-uploads/
+knowledge-base-data/
+
+# Archon configuration overrides
+archon-config.local.json
+archon.local.env
+
+# ===================================================================
+# KEEP THESE FILES (explicitly tracked)
+# ===================================================================
+
+# Important: These files SHOULD be committed
+# (This section is for documentation - git tracks by default unless ignored)
+
+# Core setup files:
+# - docker-compose.yml
+# - .env.example
+# - README.md
+# - SUPABASE_FILES.md
+# - VERIFICATION.md
+# - volumes/db/*.sql (schema files only)
+# - volumes/api/*.yml
+# - volumes/functions/
+# - volumes/logs/*.yml
+# - volumes/pooler/*.exs
